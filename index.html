@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#244c3b">
+  <title>Dietitian Tanya Rastogi | Personalised Nutrition in Jalandhar</title>
+  <meta name="description" content="Personalised nutrition for weight management, diabetes, digestion and everyday wellness. Explore 1, 2 and 3 month diet plans with Dietitian Tanya Rastogi in Jalandhar.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dietitian Tanya Rastogi | Personalised Nutrition">
+  <meta property="og:description" content="A practical, personal approach to weight management, diabetes, digestion and everyday wellness.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest:#244c3b; --deep:#173429; --sage:#e6eee4; --sage-d:#35634b;
+      --cream:#faf8f2; --white:#fff; --ink:#202c26; --muted:#526159;
+      --line:#dbe3da; --gold:#edc884; --clay:#f2e0d5; --radius:22px;
+      --shadow:0 12px 32px rgba(23,52,41,.08);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{margin:0;background:var(--cream);font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.65}
+    h1,h2,h3{font-family:"Manrope",system-ui,sans-serif;line-height:1.15;letter-spacing:-.045em;color:var(--deep);margin:0 0 .6em}
+    h1{font-size:clamp(2.8rem,5.7vw,5rem);font-weight:800}
+    h2{font-size:clamp(2rem,3.6vw,3.15rem);font-weight:800}
+    h3{font-size:1.28rem;font-weight:800;letter-spacing:-.025em}
+    p{margin:0 0 1em}
+    a{color:var(--forest)}
+    ul,ol{padding-left:1.25em;margin:0}
+    li+li{margin-top:.42em}
+    .wrap{max-width:1160px;margin:auto;padding:0 28px}
+    .section{padding:84px 0}
+    .white{background:var(--white)}
+    .sage{background:var(--sage)}
+    .lead{font-size:1.13rem;color:var(--muted);max-width:650px}
+    .section-head{margin-bottom:34px}
+    .section-head h2{margin-bottom:.28em}
+    .section-head p{margin:0}
+    .small{font-size:.92rem;color:var(--muted)}
+    .label{font-size:.84rem;letter-spacing:.06em;font-weight:700;text-transform:uppercase;color:var(--sage-d);margin-bottom:10px}
+    .skip{position:absolute;top:-100px;left:12px;padding:12px;background:white;z-index:10}
+    .skip:focus{top:12px}
+    header{background:var(--cream);position:sticky;top:0;border-bottom:1px solid var(--line);z-index:3}
+    .nav-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:16px;padding-bottom:16px}
+    .brand{color:var(--deep);text-decoration:none;font-family:"Manrope",system-ui,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:1.25rem;line-height:1.1;min-width:132px}
+    .brand small{display:block;font-family:"DM Sans",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.04em;color:var(--muted);margin-top:6px}
+    nav{display:flex;align-items:center;gap:23px;flex-wrap:wrap}
+    nav a{text-decoration:none;font-weight:600;font-size:.92rem;color:var(--ink)}
+    nav a:hover{color:var(--sage-d);text-decoration:underline}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.35em;background:var(--forest);border:1px solid var(--forest);color:var(--white);border-radius:100px;padding:13px 24px;font:700 1rem/1.35 "DM Sans",sans-serif;text-decoration:none;cursor:pointer;min-height:49px;transition:background .15s,transform .15s}
+    .btn:hover{background:var(--deep);transform:translateY(-1px)}
+    .btn.secondary{background:transparent;color:var(--forest)}
+    .btn.secondary:hover{background:var(--sage)}
+    .btn.compact{font-size:.88rem;padding:10px 18px;min-height:42px;color:var(--white)}
+    .btn.light{background:white;color:var(--forest);border-color:white}
+    .btn.light:hover{background:var(--sage)}
+    .buttons{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .hero{padding:68px 0 74px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:54px;align-items:center}
+    .hero h1 em{font-style:normal;color:var(--sage-d)}
+    .hero .lead{max-width:570px;margin-bottom:26px}
+    .hero-note{display:flex;gap:7px 15px;flex-wrap:wrap;font-size:.93rem;color:var(--muted);margin-top:23px}
+    .hero-note span+span:before{content:"·";margin-right:13px;color:var(--sage-d);font-weight:800}
+    .profile-card{background:var(--sage);border:1px solid var(--line);border-radius:34px;min-height:380px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:45px 30px 28px;text-align:center}
+    .profile-card:before,.profile-card:after{content:"";position:absolute;border-radius:100%;pointer-events:none}
+    .profile-card:before{width:230px;height:230px;background:#c7dbc6;left:-100px;top:-86px}
+    .profile-card:after{width:180px;height:180px;background:var(--gold);right:-85px;bottom:-90px}
+    .profile-card img{width:230px;height:230px;object-fit:cover;object-position:center 40%;border-radius:50%;border:7px solid white;box-shadow:var(--shadow);position:relative}
+    .profile-card h2{font-size:1.65rem;margin:18px 0 4px;position:relative}
+    .profile-card p{font-size:.98rem;color:var(--muted);margin:0;position:relative}
+    .profile-card a{font-size:.94rem;font-weight:700;margin-top:12px;position:relative}
+    .four-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .service-card{background:var(--cream);border:1px solid var(--line);padding:24px;border-radius:var(--radius);display:flex;flex-direction:column}
+    .service-card .service-mark{height:8px;width:46px;border-radius:5px;background:var(--sage-d);margin-bottom:23px}
+    .service-card:nth-child(2) .service-mark{background:#bb7a35}
+    .service-card:nth-child(3) .service-mark{background:#a86755}
+    .service-card:nth-child(4) .service-mark{background:#66857e}
+    .service-card p{color:var(--muted);font-size:.98rem}
+    .service-card ul{font-size:.94rem;padding-left:18px}
+    .service-card .list-heading{font-weight:700;color:var(--deep);font-size:.91rem;margin:8px 0 9px}
+    .service-card a{font-weight:700;font-size:.94rem;margin-top:auto;padding-top:22px}
+    .two-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}
+    .about-copy p{max-width:580px}
+    .about-details{padding:28px 30px;background:white;border-radius:var(--radius);border:1px solid var(--line)}
+    .about-details dl{margin:0}
+    .about-details dt{font-size:.84rem;font-weight:700;color:var(--sage-d);margin-top:14px}
+    .about-details dt:first-child{margin-top:0}
+    .about-details dd{margin:4px 0 16px;color:var(--deep);font-weight:600}
+    .about-details dd:last-child{margin-bottom:0}
+    .why-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .why-item{background:white;border:1px solid var(--line);border-radius:16px;padding:22px}
+    .why-item h3{font-size:1.1rem;margin:0 0 6px}
+    .why-item p{font-size:.95rem;color:var(--muted);margin:0}
+    .steps{counter-reset:steps;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;padding:0}
+    .steps li{margin:0;border-top:1px solid #adbdaf;padding:23px 4px 0 0;counter-increment:steps}
+    .steps li:before{content:counter(steps);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:white;font-weight:700;margin-bottom:19px}
+    .steps h3{font-size:1.14rem}
+    .steps p{font-size:.96rem;color:var(--muted);margin:0}
+    .price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .price-card{display:flex;flex-direction:column;align-items:flex-start;padding:30px;border-radius:var(--radius);background:white;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .price-card.featured{background:var(--forest);color:#f6f8f4;border-color:var(--forest)}
+    .price-card h3{margin:0 0 10px;font-size:1.45rem}
+    .price-card.featured h3{color:white}
+    .price-card .price{font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:-.05em;color:var(--deep);font-size:clamp(2.3rem,4vw,3rem);line-height:1.1;margin:.1em 0}
+    .price-card.featured .price{color:white}
+    .price-card .per{font-size:.9rem;color:var(--muted);margin:4px 0 15px}
+    .price-card.featured .per,.price-card.featured .price-desc{color:#edf4ed}
+    .price-card .price-desc{font-size:.98rem;color:var(--muted);margin:0 0 20px;min-height:3.5em}
+    .price-card .tag{background:var(--gold);color:var(--deep);border-radius:20px;padding:5px 12px;font-size:.78rem;font-weight:700;margin-bottom:15px}
+    .price-card .btn{width:100%;margin-top:auto}
+    .included{margin-top:27px;background:var(--sage);padding:25px 28px;border-radius:var(--radius)}
+    .included h3{margin-bottom:10px}
+    .included ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 25px;padding-left:19px}
+    .included li{margin:0}
+    .included .small{margin:15px 0 0}
+    .faq-grid{display:grid;grid-template-columns:.68fr 1.32fr;gap:55px;align-items:start}
+    details{border-bottom:1px solid #c9d6c9;padding:17px 0}
+    details:first-child{border-top:1px solid #c9d6c9}
+    summary{cursor:pointer;font-weight:700;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:15px;line-height:1.45;color:var(--deep)}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";flex:0 0 25px;text-align:center;background:#d4e2d3;color:var(--deep);border-radius:50%;height:25px;line-height:23px;font-size:20px}
+    details[open] summary:after{content:"−"}
+    details p{margin:13px 30px 1px 0;font-size:.98rem;color:var(--muted)}
+    .contact{background:var(--deep);color:white}
+    .contact h2,.contact h3{color:white}
+    .contact .lead,.contact .small{color:#d4e0d6}
+    .contact-links{display:flex;flex-direction:column;gap:12px;margin:24px 0}
+    .contact-links a{color:white;text-decoration-thickness:1px;text-underline-offset:4px;overflow-wrap:anywhere}
+    .form-card{background:white;color:var(--ink);padding:30px;border-radius:var(--radius)}
+    .form-card h3{color:var(--deep);font-size:1.5rem}
+    .form-card .small{color:var(--muted)}
+    label{display:block;margin-bottom:15px;font-weight:700;font-size:.95rem}
+    input,select{display:block;width:100%;min-height:47px;padding:10px 12px;margin-top:6px;border:1px solid #9eb1a3;border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-weight:400}
+    .form-card .btn{width:100%;margin:6px 0 10px}
+    .form-card .small{margin:0}
+    footer{padding:28px 0;background:var(--cream);font-size:.9rem;color:var(--muted)}
+    .footer-row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+    .footer-row p{margin:0 0 6px}
+    .footer-links{display:flex;gap:16px;flex-wrap:wrap}
+    footer a{font-weight:600}
+    :focus-visible{outline:3px solid #b7792a;outline-offset:3px}
+    @media(max-width:980px){
+      .four-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .hero-grid{gap:26px}
+      .two-grid,.faq-grid{gap:30px}
+      nav{gap:14px}
+      .price-card{padding:25px}
+    }
+    @media(max-width:760px){
+      html{scroll-padding-top:110px}
+      .section{padding:54px 0}
+      .wrap{padding:0 18px}
+      .hero{padding:43px 0 45px}
+      .hero-grid,.two-grid,.faq-grid{grid-template-columns:1fr;gap:26px}
+      .nav-row{flex-wrap:wrap;gap:12px;padding-top:13px;padding-bottom:13px}
+      .brand{flex:1;font-size:1.18rem}
+      .nav-row>.btn{order:1}
+      nav{order:2;width:100%;gap:8px 17px;justify-content:space-between}
+      nav a{font-size:.87rem}
+      .hero h1{font-size:clamp(2.75rem,11vw,4.1rem)}
+      .profile-card{min-height:0;padding:27px 20px}
+      .profile-card img{width:185px;height:185px}
+      .price-grid{grid-template-columns:1fr}
+      .price-card .price-desc{min-height:auto}
+      .steps{grid-template-columns:1fr 1fr}
+      .included ul{grid-template-columns:1fr}
+      .section-head{margin-bottom:24px}
+      .about-details{padding:24px}
+    }
+    @media(max-width:470px){
+      .four-grid,.why-grid,.steps{grid-template-columns:1fr}
+      .service-card{padding:23px}
+      .steps li{display:block;padding-top:16px}
+      .steps li:before{margin-bottom:12px}
+      .hero-note span+span:before{content:none}
+      .price-card,.form-card,.included{padding:23px}
+      .buttons .btn{width:100%}
+      .section{padding:48px 0}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap nav-row">
+      <a class="brand" href="#">Tanya Rastogi<small>Dietitian · Nutrition Counselling</small></a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#why">Why choose</a>
+        <a href="#packages">Packages</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <a href="#book" class="btn compact">Book consultation</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="label">Personalised nutrition · Jalandhar, Punjab</p>
+          <h1>Food that fits <em>your life.</em> Health that lasts.</h1>
+          <p class="lead">Make everyday eating feel simpler with personalised guidance for healthy weight management, blood sugar, better digestion and balanced living — using familiar foods and your real routine.</p>
+          <div class="buttons">
+            <a href="#book" class="btn">Book a consultation</a>
+            <a href="#packages" class="btn secondary">Explore packages</a>
+          </div>
+          <div class="hero-note"><span>Home-style Indian meals</span><span>Individual guidance</span><span>Progress reviews</span></div>
+        </div>
+        <div class="profile-card">
+          <img src="photo.jpg" alt="Dietitian Tanya Rastogi" width="226" height="222">
+          <h2>Dt. Tanya Rastogi</h2>
+          <p>M.Sc. Food &amp; Nutrition</p>
+          <a href="#about">Get to know your dietitian</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section white">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How can we help you?</h2>
+          <p class="lead">Choose the area you'd like to work on. Your plan will be built around your health needs and food preferences rather than a fixed diet chart.</p>
+        </div>
+        <div class="four-grid">
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true"></div>
+            <h3>Weight management</h3>
+            <p>Build a healthier relationship with food and develop practical habits without rigid rules or crash diets.</p>
+            <p class="list-heading">How we help</p>
+            <ul>
+              <li>Understand your eating routine and personal goals</li>
+              <li>Plan satisfying, balanced meals</li>
+              <li>Review progress and adapt habits over time</li>
+            </ul>
+            <a href="#book" data-service="Weight management">Explore weight support</a>
+          </article>
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true"></div>
+            <h3>Diabetes &amp; blood sugar</h3>
+            <p>Get support for everyday food choices while working towards blood sugar goals set with your medical team.</p>
+            <p class="list-heading">How we help</p>
+            <ul>
+              <li>Understand carbohydrates and balanced meals</li>
+              <li>Discuss meal timing around your routine and treatment</li>
+              <li>Review food patterns and relevant reports</li>
+            </ul>
+            <a href="#book" data-service="Diabetes and blood sugar">Explore diabetes support</a>
+          </article>
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true"></div>
+            <h3>Digestion &amp; gut health</h3>
+            <p>Explore how food and day-to-day routines may relate to bloating, constipation or digestive discomfort.</p>
+            <p class="list-heading">How we help</p>
+            <ul>
+              <li>Review food patterns and digestive concerns</li>
+              <li>Tailor fibre, fluids and meals to your tolerance</li>
+              <li>Identify when medical assessment is needed</li>
+            </ul>
+            <a href="#book" data-service="Digestion and gut health">Explore gut health support</a>
+          </article>
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true"></div>
+            <h3>Everyday wellness</h3>
+            <p>Make more confident food choices, even with a busy schedule, shifting routines or family meals.</p>
+            <p class="list-heading">How we help</p>
+            <ul>
+              <li>Review your current diet and food preferences</li>
+              <li>Plan practical meals and snack options</li>
+              <li>Build sustainable shopping and eating habits</li>
+            </ul>
+            <a href="#book" data-service="Everyday wellness and diet counselling">Explore wellness support</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section sage">
+      <div class="wrap two-grid">
+        <div class="about-copy">
+          <h2>Meet Tanya</h2>
+          <p class="lead">I believe a good diet plan should work with your life, not make your life revolve around a diet.</p>
+          <p>I am a dietitian with over two years of experience at Lifespan Diabetes Clinics and Max Healthcare (Max Hospital), Delhi, with a focus on nutritional therapy and diabetes management.</p>
+          <p>My approach starts by understanding what you eat, how your day looks, what matters to you and what your health needs are. Together, we'll work towards practical, nourishing choices that feel manageable in everyday life.</p>
+          <a href="#book" class="btn">Let's talk about your goals</a>
+        </div>
+        <div class="about-details">
+          <h3>Professional background</h3>
+          <dl>
+            <dt>Qualifications</dt><dd>M.Sc. Food &amp; Nutrition<br>B.Sc. Home Science</dd>
+            <dt>Clinical experience</dt><dd>Max Healthcare, Delhi<br>Lifespan Diabetes Clinics</dd>
+            <dt>Consultation languages</dt><dd>Hindi &amp; English</dd>
+            <dt>Based in</dt><dd>Jalandhar, Punjab</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section white">
+      <div class="wrap two-grid">
+        <div>
+          <h2>Why choose Tanya?</h2>
+          <p class="lead">Nutrition is personal. Your food culture, health, family and schedule deserve a place in your plan.</p>
+        </div>
+        <div class="why-grid">
+          <article class="why-item"><h3>Clinical experience</h3><p>Experience in nutrition counselling and diabetes care informs a considered approach to your health.</p></article>
+          <article class="why-item"><h3>Real food, real life</h3><p>Work with familiar groceries, Indian home cooking and eating occasions rather than chasing trends.</p></article>
+          <article class="why-item"><h3>Personalised planning</h3><p>Your food preferences, routine and relevant health needs shape the plan.</p></article>
+          <article class="why-item"><h3>Support beyond a chart</h3><p>Discuss what's working, what feels difficult and how the plan can be adjusted.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sage" id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What happens when you start?</h2>
+          <p class="lead">From our first conversation to ongoing reviews, each step is designed to be straightforward.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>Say hello</h3><p>Send a WhatsApp enquiry and discuss your goals, availability and package options.</p></li>
+          <li><h3>Understand your needs</h3><p>Share food habits, routine, relevant medical history and any reports during your consultation.</p></li>
+          <li><h3>Get your plan</h3><p>Receive a personalised meal plan with practical food choices and guidance for your routine.</p></li>
+          <li><h3>Review and adjust</h3><p>At follow-ups, discuss challenges, progress and changes that fit your life.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section white" id="packages">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Find the right nutrition package</h2>
+          <p class="lead">Choose how long you'd like to work together. The price shown is the total for the selected duration.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card">
+            <h3>1 month</h3>
+            <div class="price">₹2,500</div>
+            <p class="per">Total for 1 month</p>
+            <p class="price-desc">A starting point to understand your eating patterns and establish a routine.</p>
+            <a class="btn secondary" href="#book" data-package="1 month — ₹2,500">Choose 1 month</a>
+          </article>
+          <article class="price-card">
+            <h3>2 months</h3>
+            <div class="price">₹4,000</div>
+            <p class="per">₹2,000 per month on average</p>
+            <p class="price-desc">More time to practise new habits, review challenges and refine your plan.</p>
+            <a class="btn secondary" href="#book" data-package="2 months — ₹4,000">Choose 2 months</a>
+          </article>
+          <article class="price-card featured">
+            <span class="tag">Lowest monthly cost</span>
+            <h3>3 months</h3>
+            <div class="price">₹5,000</div>
+            <p class="per">Approx. ₹1,667 per month</p>
+            <p class="price-desc">An extended period for continued guidance, habit building and plan adjustments.</p>
+            <a class="btn light" href="#book" data-package="3 months — ₹5,000">Choose 3 months</a>
+          </article>
+        </div>
+        <div class="included">
+          <h3>What's included in the packages?</h3>
+          <ul>
+            <li>Personal nutrition and lifestyle assessment</li>
+            <li>Individualised meal plan</li>
+            <li>Food choices and practical meal guidance</li>
+            <li>Follow-up reviews and plan adjustments</li>
+          </ul>
+          <p class="small">Follow-up frequency, consultation format, payment details and medical suitability will be discussed before you confirm your package. Results vary between individuals.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section sage">
+      <div class="wrap faq-grid">
+        <div>
+          <h2>Let's clear up the confusion.</h2>
+          <p class="lead">Real questions about everyday food, health goals and what to expect from nutrition counselling.</p>
+          <a href="#book" class="btn secondary">Ask Tanya a question</a>
+        </div>
+        <div>
+          <details>
+            <summary>Do I really need to give up roti, rice or my evening chai?</summary>
+            <p>Not automatically. Your favourite foods can often be included in a balanced plan. We'll discuss portions, combinations and timing based on your health needs and routine.</p>
+          </details>
+          <details>
+            <summary>I've tried many diets. Why does it feel so hard to stay consistent?</summary>
+            <p>Strict rules often don't account for busy workdays, family meals or individual preferences. We'll look at what made previous plans difficult and work on realistic changes that fit your life.</p>
+          </details>
+          <details>
+            <summary>My stomach feels bloated even when I eat "healthy". Can nutrition help?</summary>
+            <p>Yes, food patterns and individual tolerance are worth exploring. We'll review your symptoms, meals and routine without automatically removing entire food groups. Ongoing, severe or unexplained symptoms should be assessed by a doctor.</p>
+          </details>
+          <details>
+            <summary>Can I eat the same food as my family instead of cooking separately?</summary>
+            <p>That's the idea wherever possible. Your plan can use everyday meals with practical portions and adjustments, while keeping your specific health needs in mind.</p>
+          </details>
+          <details>
+            <summary>I have diabetes. Can a diet plan help alongside my medicines?</summary>
+            <p>Nutrition is an important part of diabetes care. We'll discuss meal balance, carbohydrates and eating patterns alongside your doctor's treatment plan. Never stop or change medicines without your prescribing clinician.</p>
+          </details>
+          <details>
+            <summary>What if I have a celebration, travel plans or a busy work week?</summary>
+            <p>Your life doesn't have to stop for a plan. We can discuss practical options for eating out, family gatherings and changing routines, then review what you found manageable.</p>
+          </details>
+          <details>
+            <summary>How will we measure progress beyond the weighing scale?</summary>
+            <p>Depending on your personal goals, we'll discuss relevant health indicators, energy, digestion, meal consistency and how confident you feel making food choices. There is no promised weight-loss amount or fixed timeline.</p>
+          </details>
+          <details>
+            <summary>What should I bring to my first consultation?</summary>
+            <p>Think about your usual meals, schedule, goals and food preferences. If relevant, have recent reports and medication details ready for the consultation. You do not need to include sensitive medical information in your initial WhatsApp enquiry.</p>
+          </details>
+          <details>
+            <summary>Which package should I choose if I'm just starting?</summary>
+            <p>One month can be a way to begin. Longer packages provide more time for reviews and adjustments. If you're unsure, discuss your goals and availability with Tanya before choosing.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="book">
+      <div class="wrap two-grid">
+        <div>
+          <h2>Let's begin with a conversation.</h2>
+          <p class="lead">Share your name, what you'd like help with and the package you're interested in. We'll discuss the next steps before you book.</p>
+          <div class="contact-links">
+            <a href="tel:+918630682748">Call: +91 81466 90939</a>
+            <a href="mailto:dtanyagarg@gmail.com">Email: dtanyagarg@gmail.com</a>
+            <p class="small">Based in Jalandhar, Punjab · Hindi &amp; English</p>
+          </div>
+          <a href="https://wa.me/918630682748" class="btn light">Chat directly on WhatsApp</a>
+        </div>
+        <form class="form-card" id="booking-form">
+          <h3>Request a consultation</h3>
+          <label for="client-name">Your name
+            <input id="client-name" name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your name">
+          </label>
+          <label for="service">I'd like help with
+            <select id="service" name="service" required>
+              <option value="">Select your goal</option>
+              <option>Weight management</option>
+              <option>Diabetes and blood sugar</option>
+              <option>Digestion and gut health</option>
+              <option>Everyday wellness and diet counselling</option>
+              <option>More than one concern / other</option>
+            </select>
+          </label>
+          <label for="package-select">Package I'm interested in
+            <select id="package-select" name="package">
+              <option>Not sure yet — discuss with Tanya</option>
+              <option>1 month — ₹2,500</option>
+              <option>2 months — ₹4,000</option>
+              <option>3 months — ₹5,000</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Continue on WhatsApp</button>
+          <p class="small">This opens WhatsApp with a prepared message. No payment is collected here, and an appointment is only confirmed after Tanya replies. Please avoid sharing sensitive health details in this enquiry.</p>
+          <noscript><p class="small">JavaScript is disabled. Please use the direct WhatsApp link or call Tanya instead.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <div>
+        <p><strong>Dietitian Tanya Rastogi</strong> · Jalandhar, Punjab</p>
+        <p>Nutrition counselling complements medical care. This website does not provide a diagnosis or replace treatment.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/tanya-rastogi-508800416/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.instagram.com/mantra4gudhealth" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="#book">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (() => {
+      const service = document.getElementById('service');
+      const packageSelect = document.getElementById('package-select');
+      document.querySelectorAll('[data-service]').forEach(link => {
+        link.addEventListener('click', () => { service.value = link.dataset.service; });
+      });
+      document.querySelectorAll('[data-package]').forEach(link => {
+        link.addEventListener('click', () => { packageSelect.value = link.dataset.package; });
+      });
+      document.getElementById('booking-form').addEventListener('submit', event => {
+        event.preventDefault();
+        const field = document.getElementById('client-name');
+        const name = field.value.trim();
+        if (!name) {
+          field.setCustomValidity('Please enter your name.');
+          field.reportValidity();
+          return;
+        }
+        const message = 'Hello Tanya, my name is ' + name + '.\nI would like help with: ' + service.value +
+          '.\nPackage of interest: ' + packageSelect.value + '.\nPlease let me know the consultation details and next steps.';
+        window.location.href = 'https://wa.me/918630682748?text=' + encodeURIComponent(message);
+      });
+      document.getElementById('client-name').addEventListener('input', event => { event.target.setCustomValidity(''); });
+    })();
+  </script>
+</body>
+</html>
